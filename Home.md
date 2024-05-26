@@ -43,28 +43,30 @@ Now you can open some of the files to use. You can either go through Gazebo if y
 There are six different worlds created, with ranging tides (Low, High) and obstacles (No, Low, High). 
 `cd ~/catkin_ws/src/uuv_littoral_simulation/worlds`
 
-`gazebo HTide_Hobstacle.world` High tide and high obstacles
+`gazebo HTide_HObstacle.world` High tide and high obstacles
 
-`gazebo HTide_Lobstacle.world` High tide and low obstacles
+`gazebo HTide_LObstacle.world` High tide and low obstacles
 
-`gazebo HTide_Nobstacle.world` High tide and no obstacles
+`gazebo HTide_NObstacle.world` High tide and no obstacles
 
-`gazebo LTide_Hobstacle.world` Low tide and high obstacles
+`gazebo LTide_HObstacle.world` Low tide and high obstacles
 
-`gazebo LTide_Lobstacle.world` Low tide and low obstacles
+`gazebo LTide_LObstacle.world` Low tide and low obstacles
 
-`gazebo LTide_Nobstacle.world` Low tide and no obstacles
+`gazebo LTide_NObstacle.world` Low tide and no obstacles
 
 
 Or you can use the roslaunch function 
 
-`roslaunch uuv_littoral_simulation HTide_Hobstacle.launch`
+`roslaunch uuv_littoral_simulation HTide_HObstacle.launch`
 
-`roslaunch uuv_littoral_simulation HTide_Hobstacle.launch`
+`roslaunch uuv_littoral_simulation HTide_LObstacle.launch`
 
-`roslaunch uuv_littoral_simulation HTide_Hobstacle.launch`
+`roslaunch uuv_littoral_simulation HTide_NObstacle.launch`
 
-`roslaunch uuv_littoral_simulation HTide_Hobstacle.launch`
+`roslaunch uuv_littoral_simulation LTide_HObstacle.launch`
 
-`roslaunch uuv_littoral_simulation HTide_Hobstacle.launch`
+`roslaunch uuv_littoral_simulation LTide_LObstacle.launch`
+
+`roslaunch uuv_littoral_simulation LTide_NObstacle.launch`
 
