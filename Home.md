@@ -38,6 +38,7 @@ export GAZEBO_MODEL_PATH=$HOME/catkin_ws/src/uuv_littoral_simulation/models:$GAZ
 ```
 Once this is saved and closed, ensure to source the bashrc file using `source ~/.bashrc`. 
 
+## Opening A World File 
 Now you can open some of the files to use. You can either go through Gazebo if you want to alter to model for your own purpose. 
 
 There are six different worlds created, with ranging tides (Low, High) and obstacles (No, Low, High). 
