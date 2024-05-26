@@ -21,6 +21,7 @@ Once you have the new file that you are happy with, bring it across to the corre
 
 `cd ~/catkin_ws/src/uuv_littoral_simulation/models/seabed/` 
 
+![image](https://github.com/ConnorKeogh/uuv_littoral_simulation/assets/125931151/b0465cd8-1a75-4d4f-b7d6-d38ca802264a)
 
 ## Update the Gazebo Worlds
 Once this is done, you may need to check the placement of other objects in the scene as it will likely have changed. 
