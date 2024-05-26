@@ -1,4 +1,8 @@
 # Setup Instruction Manual
+## Special Mention
+Not all of the models included within this have been created by myself. Most items have details within the folder for where they come from and for those that do not, please see the [Gazebo Library](https://app.gazebosim.org/Cole/fuel/models/Sunken%20Ship).
+
+
 ## Pre-Requisites
 
 Ensure you have the following downloaded: 
