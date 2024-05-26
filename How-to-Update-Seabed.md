@@ -15,7 +15,7 @@ Extract from Instruction video linked above
 Or you can try to use a [Python script](https://github.com/uuvsimulator/uuv_simulator/wiki/Making-your-seabed-world-model) defined in another GitHub repo. See the following photo for an extract from their Wiki
 ![image](https://github.com/ConnorKeogh/uuv_littoral_simulation/assets/125931151/ece1ee29-8c09-438b-a5ff-3f90fbed43e1)
 
-## Replacing the existing one
+## Replacing the existing seabed
 Once you have the new file that you are happy with, bring it across to the correct folder and replace the "seabed.stl" file. Recommendation is to archive it by renaming to "seabed_archive.stl" so that it can be referenced later if required.
 
 
