@@ -1,4 +1,3 @@
-TODO
 # Updating the placement of models
 
 Each of the models in the file can have their positions updated with ease. This could be to lower the tide on the water level, change the orientation of boats or just adding general obstacles. To update the pose is very simple, find the relevant values between with `<pose> </pose>`. 
